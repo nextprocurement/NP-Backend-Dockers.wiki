@@ -1,6 +1,12 @@
 | Endpoint               | Description                                                                                                                | Format                             |
 |------------------------|----------------------------------------------------------------------------------------------------------------------------|------------------------------------|
-| /embedding/generate    | Generates embeddings for a given text using either a Word2Vec model trained on topic descriptions or a SentenceBERT model. | ```json {"thetas": thetas} ```    |
+| /embedding/generate    | Generates embeddings for a given text using either a Word2Vec model trained on topic descriptions or a SentenceBERT model. | ```json {
+  "responseHeader": {
+    "status": status,
+    "time": time
+  },
+  "response": embedding
+} ```    |
 | /inference/predict     | Predicts the topic proportions of a given document based on a specified topic model.                                       | ```json {"thetas": thetas} ```    |
 | /lemmatization/extract | Lemmatizes a given text.                                                                                                   | ```json {"thetas": thetas} ```    |
 | /cpv/predict           | Predicts the Common Procurement Vocabulary (CPV) for a given tender objective.                                            | ```json {"thetas": thetas} ```    |
