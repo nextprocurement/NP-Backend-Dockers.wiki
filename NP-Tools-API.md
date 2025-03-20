@@ -47,8 +47,13 @@ Extract the specific objective of the contract from the previously obtained text
 
 #### **Request:**
 ```bash
-curl -X POST http://your_server/objective/extract -H "Content-Type: application/json" -d '{
-  "text": ""SERVICIO DE MOVILIDAD URBANA 4 q Taragoza AYUNTAMIENTO N\" : 1.376.96712019 ASI]NTO: CONITAtACióN dE IA \"COORDTNACIÓN Y ASISTENCIE TÉCNTCA EN MATERIA DE SEGURTDAD Y SALUD EN LAS ACTUACIONES DEL SERVICIO DE MOVILIDAD URBANA\". pr,rnco DE pRnscRrpcroNEs rÉcxrcAs PARTTcULARES (PPTP) 1. AI\\ITECEDENTES En cumplimiento de la Ley 3111995, de 8 de noviembre, de Prevención de Riesgos Laborales, por la que se promueve la seguridad y la salud del personal laboral, incluyendo al personal de las Administraciones Públicas, así como con el R.D. 162711997, de 24 de octubre..."
+curl -X 'POST' \
+  'http://kumo01:112/objective/extract/' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "text": "SERVICIO DE MOVILIDAD URBANA 4 q Taragoza AYUNTAMIENTO N\" : 1.376.96712019 ASI]NTO: CONITAtACióN dE IA \"COORDTNACIÓN Y ASISTENCIE TÉCNTCA EN MATERIA DE SEGURTDAD Y SALUD EN LAS ACTUACIONES DEL SERVICIO DE MOVILIDAD URBANA\". pr,rnco DE pRnscRrpcroNEs rÉcxrcAs PARTTcULARES (PPTP) 1. AI\\ITECEDENTES En cumplimiento de la Ley 3111995, de 8 de noviembre, de Prevención de Riesgos Laborales, por la que se promueve la seguridad y la salud del personal laboral, incluyendo al personal de las Administraciones Públicas, así como con el R.D. 162711997..."
+}'
 }'
 ```
 
